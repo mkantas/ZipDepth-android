@@ -23,6 +23,9 @@ checkpoints/**
 *.onnx
 *.bin
 
+# Keep the Android app's bundled ONNX models
+!android/app/src/main/assets/*.onnx
+
 # Outputs
 output/
 eval_results/
@@ -47,6 +50,15 @@ wandb/
 .idea/
 *.swp
 *.swo
+
+# Android / Gradle local artifacts
+android/.gradle/
+android/local.properties
+android/.idea/
+android/app/build/
+android/build/
+*.iml
+local.properties
 
 # OS
 .DS_Store
